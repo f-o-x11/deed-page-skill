@@ -1,5 +1,7 @@
 # deed.page MCP server and agent skill
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-f-o-x11-deed-page-skill-6c30e910/badge.svg)](https://www.tensorblock.co/mcp/servers/github-f-o-x11-deed-page-skill-6c30e910)
+
 [![deed.page skill on AI Agents Listing](https://aiagentslisting.com/deed-page-skill/badge.svg?claim=fa12ee67e464c1b602809f23e618375c)](https://aiagentslisting.com/mcp/deed-page-skill)
 [![ToolSDK MCP Registry](https://badges.toolsdk.ai/badge/@toolsdk-remote/deed-page)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/#%40toolsdk-remote%2Fdeed-page)
 
